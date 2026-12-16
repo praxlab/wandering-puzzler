@@ -10,11 +10,3 @@ updates:
     labels:
       - "dependencies"
     open-pull-requests-limit: 10
-
-  # Keep GitHub Actions up to date when workflows are added
-  - package-ecosystem: "github-actions"
-    directory: "/"
-    schedule:
-      interval: "weekly"
-    labels:
-      - "dependencies"
